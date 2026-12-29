@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01-close-the-notes",
+    "title": "Close the Notes",
+    "type": "Image",
+    "sector": "Retrieval practice",
+    "brief": "A closed notebook and a blank page capture the moment a student tries to remember without looking.",
+    "creative_approach": "A study-poster concept built around one behavior: pull ideas from memory before reopening the notes.",
+    "format": "Generated still · Landscape"
+  },
+  {
+    "id": "02-make-it-a-repeat",
+    "title": "Make It a Repeat",
+    "type": "Image",
+    "sector": "Spaced practice",
+    "brief": "Three groups of flashcards, separated by light and shadow, suggest reviewing across days.",
+    "creative_approach": "A still-life image turns an abstract idea about timing into a visual sequence.",
+    "format": "Generated still · Landscape"
+  },
+  {
+    "id": "03-show-your-work",
+    "title": "Show Your Work",
+    "type": "Image",
+    "sector": "Self-explanation",
+    "brief": "Two students point to a diagram as they talk through the reasoning behind a worked example.",
+    "creative_approach": "The illustration brief focuses on the reasoning between steps, not just the finished answer.",
+    "format": "Generated still · Landscape"
+  },
+  {
+    "id": "04-less-on-the-desk",
+    "title": "Less on the Desk",
+    "type": "Image",
+    "sector": "Study environment",
+    "brief": "A clear desk, a short timer, and a phone set aside illustrate one way to prepare for a study session.",
+    "creative_approach": "This is a practical setup idea, not a claim about how every student should focus.",
+    "format": "Generated still · Landscape"
+  },
+  {
+    "id": "05-recall-check",
+    "title": "Recall, Then Check",
+    "type": "Video",
+    "sector": "Retrieval practice",
+    "brief": "Close the notes, write what you can remember, then reopen the material and check the gaps.",
+    "creative_approach": "The clip makes self-quizzing feel like a low-stakes way to practise, not another exam.",
+    "format": "Motion design · Vertical"
+  },
+  {
+    "id": "06-space-it-out",
+    "title": "Space It Out",
+    "type": "Video",
+    "sector": "Spaced practice",
+    "brief": "Revisit one topic across several sessions instead of saving all the review for one day.",
+    "creative_approach": "The timeline shows one example schedule, not a fixed interval every learner should follow.",
+    "format": "Motion design · Vertical"
+  },
+  {
+    "id": "07-mix-the-problems",
+    "title": "Mix the Problems",
+    "type": "Video",
+    "sector": "Interleaved maths practice",
+    "brief": "Mix familiar maths problem types so you have to decide which strategy fits each one.",
+    "creative_approach": "The clip distinguishes mixed practice from trying to learn several unfamiliar methods at once.",
+    "format": "Motion design · Vertical"
+  },
+  {
+    "id": "08-avatar-explain",
+    "title": "Explain the Why",
+    "type": "Avatar UGC",
+    "sector": "Self-explanation",
+    "brief": "A fictional student presenter walks through how to ask why a step in a worked example makes sense.",
+    "creative_approach": "The useful moment is finding the step you can’t yet justify, then checking the explanation.",
+    "format": "Fictional avatar · Vertical"
+  },
+  {
+    "id": "09-avatar-first-step",
+    "title": "Make the First Step Smaller",
+    "type": "Avatar UGC",
+    "sector": "Getting started",
+    "brief": "A fictional student makes a study session easier to start by choosing one concrete task.",
+    "creative_approach": "A short timer is an optional planning aid, not a prescribed duration or a promise about focus.",
+    "format": "Fictional avatar · Vertical"
+  },
+  {
+    "id": "10-avatar-mistake",
+    "title": "Keep a Mistake Log",
+    "type": "Avatar UGC",
+    "sector": "Feedback and review",
+    "brief": "A fictional student shows a way to record an error, correct it and try a similar question.",
+    "creative_approach": "The checklist turns each mistake into a specific next practice task.",
+    "format": "Fictional avatar · Vertical"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01-after-rain",
+    "title": "After the Rain",
+    "type": "Image",
+    "sector": "Automotive editorial",
+    "brief": "A rain-soaked hero frame for an unbranded compact hatchback.",
+    "creative_approach": "The concrete garage and reflections put the car in a real-feeling setting rather than a showroom.",
+    "format": "Generated still · Landscape"
+  },
+  {
+    "id": "02-pocket-angle",
+    "title": "Pocket Angle",
+    "type": "Image",
+    "sector": "Product photography",
+    "brief": "A launch image for a fictional pocket action camera.",
+    "creative_approach": "Lime sidelight picks out the lens and magnetic clip without relying on a logo.",
+    "format": "Generated still · Landscape"
+  },
+  {
+    "id": "03-afterglow",
+    "title": "Afterglow",
+    "type": "Image",
+    "sector": "Music-event editorial",
+    "brief": "A concert-memory cover from the audience’s point of view.",
+    "creative_approach": "An anonymous crowd and violet light sell the memory without depicting a real artist or event.",
+    "format": "Generated still · Landscape"
+  },
+  {
+    "id": "04-calamansi-hour",
+    "title": "Calamansi Hour",
+    "type": "Image",
+    "sector": "Beverage campaign",
+    "brief": "A bright summer still for a fictional calamansi sparkling drink.",
+    "creative_approach": "Condensation, citrus, and hard light make the flavor legible without a wordmark.",
+    "format": "Generated still · Landscape"
+  },
+  {
+    "id": "05-parked-shot",
+    "title": "Three Angles, One Car",
+    "type": "Video",
+    "sector": "Automotive social",
+    "brief": "A vertical shot-list teaser built around filming a parked car.",
+    "creative_approach": "Three framing ideas make the video useful even without sound.",
+    "format": "Motion design · Vertical"
+  },
+  {
+    "id": "06-tool-test",
+    "title": "Same Brief, Three AIs",
+    "type": "Video",
+    "sector": "Tech editorial",
+    "brief": "A motion teaser for a fair comparison of three AI tools.",
+    "creative_approach": "The clip explains what to compare without inventing a winner, benchmark, or demo result.",
+    "format": "Motion design · Vertical"
+  },
+  {
+    "id": "07-weekly-reset",
+    "title": "The Friday Reset",
+    "type": "Video",
+    "sector": "Workflow explainer",
+    "brief": "A short visual checklist for getting next week’s work in order.",
+    "creative_approach": "A task-board motif shows the steps instead of asking viewers to read a dense tutorial.",
+    "format": "Motion design · Vertical"
+  },
+  {
+    "id": "08-avatar-camera",
+    "title": "Before You Hit Record",
+    "type": "Avatar UGC",
+    "sector": "Creator-style tip",
+    "brief": "A fictional creator gives a quick tip for setting up a tiny camera.",
+    "creative_approach": "A direct-to-camera format delivers one useful setup check before the viewer starts shooting.",
+    "format": "Illustrated avatar · Vertical"
+  },
+  {
+    "id": "09-avatar-sheets",
+    "title": "Your Sheet, Less Mess",
+    "type": "Avatar UGC",
+    "sector": "Creator-style productivity",
+    "brief": "A fictional creator explains a simple due-date cleanup routine.",
+    "creative_approach": "The hook starts with a familiar spreadsheet problem and gives one action to try.",
+    "format": "Illustrated avatar · Vertical"
+  },
+  {
+    "id": "10-avatar-citrus",
+    "title": "The Calamansi Reset",
+    "type": "Avatar UGC",
+    "sector": "Spec beverage ad",
+    "brief": "An illustrated creator introduces a fictional calamansi sparkling drink.",
+    "creative_approach": "The ad uses a visual product reveal rather than a fabricated customer testimonial.",
+    "format": "Illustrated avatar · Vertical"
+  }
+]
