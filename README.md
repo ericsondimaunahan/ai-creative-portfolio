@@ -68,6 +68,10 @@ Study-skills concepts that turn learning-science ideas (retrieval practice, spac
 | [![Explain the Why](thumbnails/how-we-study-08-avatar-explain.jpg)](videos/how-we-study-08-avatar-explain.mp4) | [![Make the First Step Smaller](thumbnails/how-we-study-09-avatar-first-step.jpg)](videos/how-we-study-09-avatar-first-step.mp4) | [![Keep a Mistake Log](thumbnails/how-we-study-10-avatar-mistake.jpg)](videos/how-we-study-10-avatar-mistake.mp4) |
 | **Explain the Why** (15 s). A fictional presenter on asking why a step in a worked example makes sense. [Watch MP4](videos/how-we-study-08-avatar-explain.mp4) | **Make the First Step Smaller** (15 s). A fictional presenter on starting a session with one concrete task. [Watch MP4](videos/how-we-study-09-avatar-first-step.mp4) | **Keep a Mistake Log** (15 s). A fictional presenter on recording an error, correcting it, and trying a similar question. [Watch MP4](videos/how-we-study-10-avatar-mistake.mp4) |
 
+## BreatheFree Spec Ad
+
+- [BreatheFree UGC ad](videos/breathefree-ad-sienna.mp4) (26 s, vertical 9:16). BreatheFree UGC ad (HeyGen stock presenter Sienna, script and captions by Ericson; captions and overlays burned in with FFmpeg; free-plan 720p with HeyGen watermark). Speculative sample made for BreatheFree, not a client commission. [Watch MP4](https://raw.githubusercontent.com/ericsondimaunahan/ai-creative-portfolio/main/videos/breathefree-ad-sienna.mp4)
+
 ## Tools & Process
 
 - **ChatGPT** — concept development, hooks, scripts, prompt frameworks, and illustration/motion direction.
