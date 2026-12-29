@@ -1,0 +1,22 @@
+name: decode-breathefree
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 video into binary file
+        run: |
+          set -euo pipefail
+          mkdir -p videos
+          cat $(ls _b64/videos/breathefree-ad-sienna.mp4.b64.part* | sort) | base64 -d > videos/breathefree-ad-sienna.mp4
+          echo "2f79a5fe4c693cbca7f6b38f47cedd40  videos/breathefree-ad-sienna.mp4" | md5sum -c -
+          rm -rf _b64
+          git config user.name "ericsondimaunahan"
+          git config user.email "33416956+ericsondimaunahan@users.noreply.github.com"
+          git add -A
+          git commit -m "Add BreatheFree spec ad video"
+          git push origin HEAD:main
